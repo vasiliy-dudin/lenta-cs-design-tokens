@@ -72,7 +72,7 @@ export default {
 				defaultIcon: '#212121',
 				menuIcon: '#757575',
 				defaultLayout: '#FFFFFF',
-				baseLayout: '#F5F5F5',
+				baseLayout: '#ffffff',
 				actionLayout: '#E3F2FD',
 				darken: '#000000',
 			},
