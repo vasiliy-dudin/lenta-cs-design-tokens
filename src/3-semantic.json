@@ -84,6 +84,19 @@
 				}
 			}
 		},
+		"plain": {
+			"opacity": {
+				"$type": "number",
+				"$value": {
+					"Light": "{_vuetify-sass.plain-opacity} * 100",
+					"Dark": "{_vuetify-sass.plain-opacity} * 100"
+				},
+				"$scope": [
+					"OPACITY"
+				],
+				"$description": "Plain variant opacity"
+			}
+		},
 		"border": {
 			"divider": {
 				"$type": "color",
@@ -191,6 +204,13 @@
 						"Light": "{_vuetify-sass.button-disabled-overlay} / {_vuetify-sass.button-disabled-opacity}",
 						"Dark": "{_vuetify-sass.button-disabled-overlay} / {_vuetify-sass.button-disabled-opacity}"
 					}
+				},
+				"focus-ring": {
+					"$type": "number",
+					"$value": {
+						"Light": "{_vuetify-sass.button-focus-ring-opacity} * 2",
+						"Dark": "{_vuetify-sass.button-focus-ring-opacity} * 2"
+					}
 				}
 			},
 			"disabled": {
@@ -202,8 +222,20 @@
 					},
 					"$scope": [
 						"OPACITY"
-					]
+					],
+					"$description": "Disabled component opacity"
 				}
+			},
+			"focus-ring-width": {
+				"$type": "number",
+				"$value": {
+					"Light": 2,
+					"Dark": 2
+				},
+				"$scope": [
+					"STROKE_FLOAT"
+				],
+				"$description": "Focus ring width"
 			},
 			"default": {
 				"hover": {
@@ -214,7 +246,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -224,7 +257,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -234,7 +268,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.default}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.default}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"primary": {
@@ -246,7 +292,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -256,7 +303,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -266,7 +314,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.primary}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.primary}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"secondary": {
@@ -278,7 +338,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -288,7 +349,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -298,7 +360,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.secondary}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.secondary}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"tertiary": {
@@ -310,7 +384,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -320,7 +395,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -330,7 +406,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.tertiary}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.tertiary}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"info": {
@@ -342,7 +430,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -352,7 +441,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -362,7 +452,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.info}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.info}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"success": {
@@ -374,7 +476,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -384,7 +487,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -394,7 +498,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.success}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.success}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"warning": {
@@ -406,7 +522,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -416,7 +533,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -426,7 +544,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.warning}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.warning}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"error": {
@@ -438,7 +568,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -448,7 +579,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -458,7 +590,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, transparent variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.error}, {_vuetify-sass.button-focus-ring-opacity})",
+						"Dark": "alpha({schemes.error}, {_vuetify-sass.button-focus-ring-opacity})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, transparent variants"
 				}
 			},
 			"on-default": {
@@ -470,7 +614,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -480,7 +625,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -490,7 +636,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -500,7 +647,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-default}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-default}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			},
 			"on-primary": {
@@ -512,7 +671,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -522,7 +682,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -532,7 +693,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -542,7 +704,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-primary}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-primary}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			},
 			"on-secondary": {
@@ -554,7 +728,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -564,7 +739,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -574,7 +750,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -584,7 +761,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-secondary}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-secondary}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			},
 			"on-tertiary": {
@@ -596,7 +785,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -606,7 +796,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -616,7 +807,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -626,7 +818,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-tertiary}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-tertiary}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			},
 			"on-info": {
@@ -638,7 +842,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -648,7 +853,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -658,7 +864,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -668,7 +875,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-info}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-info}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			},
 			"on-success": {
@@ -680,7 +899,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -690,7 +910,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -700,7 +921,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -710,7 +932,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-success}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-success}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			},
 			"on-warning": {
@@ -722,7 +956,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -732,7 +967,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -742,7 +978,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -752,7 +989,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-warning}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-warning}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			},
 			"on-error": {
@@ -764,7 +1013,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"focus": {
 					"$type": "color",
@@ -774,7 +1024,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"activated": {
 					"$type": "color",
@@ -784,7 +1035,8 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
 				},
 				"disabled": {
 					"$type": "color",
@@ -794,7 +1046,19 @@
 					},
 					"$scope": [
 						"ALL_FILLS"
-					]
+					],
+					"$description": "State layer, filled variants"
+				},
+				"focus-ring": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-error}, {states._on-fill.focus-ring})",
+						"Dark": "alpha({schemes.on-error}, {states._on-fill.focus-ring})"
+					},
+					"$scope": [
+						"STROKE_COLOR"
+					],
+					"$description": "Focus ring, filled variants"
 				}
 			}
 		},
@@ -961,6 +1225,20 @@
 					"Light": 0.12,
 					"Dark": 0.12
 				}
+			},
+			"button-focus-ring-opacity": {
+				"$type": "number",
+				"$value": {
+					"Light": 0.25,
+					"Dark": 0.25
+				}
+			},
+			"plain-opacity": {
+				"$type": "number",
+				"$value": {
+					"Light": 0.62,
+					"Dark": 0.62
+				}
 			}
 		},
 		"appBar": {
@@ -1081,8 +1359,8 @@
 			"fill": {
 				"$type": "color",
 				"$value": {
-					"Light": "rgba(0, 0, 0, 0.5)",
-					"Dark": "rgba(0, 0, 0, 0.5)"
+					"Light": "alpha({schemes.scrim}, 32%)",
+					"Dark": "alpha({schemes.scrim}, 32%)"
 				},
 				"$scope": [
 					"ALL"
@@ -1348,8 +1626,8 @@
 			"disabled-opacity": {
 				"$type": "number",
 				"$value": {
-					"Light": 38,
-					"Dark": 38
+					"Light": "{vuetify-variables.disabled-opacity} * 100",
+					"Dark": "{vuetify-variables.disabled-opacity} * 100"
 				}
 			}
 		},

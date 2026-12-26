@@ -20,6 +20,50 @@
 				"$scope": [
 					"ALL"
 				]
+			},
+			"surface-variant": {
+				"$type": "color",
+				"$value": {
+					"Light": "{colors-m3.neutral-variant-30}",
+					"Dark": "{colors-m3.neutral-variant-80}"
+				},
+				"$scope": [
+					"ALL"
+				],
+				"$description": "Temporary tone, to be replaced"
+			},
+			"on-surface-variant": {
+				"$type": "color",
+				"$value": {
+					"Light": "{colors-m3.neutral-variant-95}",
+					"Dark": "{colors-m3.neutral-variant-10}"
+				},
+				"$scope": [
+					"ALL"
+				],
+				"$description": "Temporary tone, to be replaced"
+			},
+			"surface-light": {
+				"$type": "color",
+				"$value": {
+					"Light": "{colors-m3.neutral-variant-90}",
+					"Dark": "{colors-m3.neutral-variant-30}"
+				},
+				"$scope": [
+					"ALL"
+				],
+				"$description": "Temporary tone, to be replaced"
+			},
+			"on-surface-light": {
+				"$type": "color",
+				"$value": {
+					"Light": "{colors-m3.neutral-variant-10}",
+					"Dark": "{colors-m3.neutral-variant-90}"
+				},
+				"$scope": [
+					"ALL"
+				],
+				"$description": "Temporary tone, to be replaced"
 			}
 		}
 	}
