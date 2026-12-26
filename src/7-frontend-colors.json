@@ -1,0 +1,160 @@
+{
+	"Theme": {
+		"schemes": {
+			"baseLayout": {
+				"$type": "color",
+				"$value": {
+					"Light": "{schemes.surface-container-lowest}",
+					"Dark": "{schemes.surface-container-high}"
+				},
+				"$description": "Cards and sections background",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"primary-darken-1": {
+				"$type": "color",
+				"$value": {
+					"Light": "#5E43A3",
+					"Dark": "#5E43A3"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"secondary-darken-1": {
+				"$type": "color",
+				"$value": {
+					"Light": "#57516A",
+					"Dark": "#57516A"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"secondary-darken-2": {
+				"$type": "color",
+				"$value": {
+					"Light": "#5B5E72",
+					"Dark": "#5B5E72"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"error-darken-1": {
+				"$type": "color",
+				"$value": {
+					"Light": "#A31212",
+					"Dark": "#A31212"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"error-text": {
+				"$type": "color",
+				"$value": {
+					"Light": "#FFFFFF",
+					"Dark": "#FFFFFF"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"alert-warning": {
+				"$type": "color",
+				"$value": {
+					"Light": "#FFE2B7",
+					"Dark": "#663C00"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"table-surface": {
+				"$type": "color",
+				"$value": {
+					"Light": "#FBF9F9",
+					"Dark": "#0F0E0D"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"defaultLayout": {
+				"$type": "color",
+				"$value": {
+					"Light": "#FFFFFF",
+					"Dark": "#212121"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"actionLayout": {
+				"$type": "color",
+				"$value": {
+					"Light": "#E3F2FD",
+					"Dark": "#424242"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"defaultIcon": {
+				"$type": "color",
+				"$value": {
+					"Light": "#212121",
+					"Dark": "#FFFFFF"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"menuIcon": {
+				"$type": "color",
+				"$value": {
+					"Light": "#757575",
+					"Dark": "#ffffffff"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"darken": {
+				"$type": "color",
+				"$value": {
+					"Light": "#000000",
+					"Dark": "#ffffff"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			},
+			"section-subtitle": {
+				"$type": "color",
+				"$value": {
+					"Light": "#000000",
+					"Dark": "#FFFFFF"
+				},
+				"$description": "Custom colour added by the frontend developer in OSA",
+				"$scope": [
+					"ALL"
+				]
+			}
+		}
+	}
+}

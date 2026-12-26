@@ -11,11 +11,12 @@ Design tokens for the Lenta Omni Support Admin design system, shared between Fig
   - `4-basic.json` — `Basic`: spacing, breakpoints, typography
   - `5-colors-m3.generated.json` — M3 tonal palettes `Basic.colors-m3` (generated)
   - `6-colors-m2.json` — Material 2 palettes `Basic.colors-m2`
+  - `7-frontend-colors.json` — `Theme.schemes` colours added by the frontend developer (`baseLayout`, `defaultIcon`, `section-subtitle` and others). The last file, so they come after all other roles. Add new frontend colours here, not to `extra` in `vuetify-theme.config.js`
 - `m3-palette.config.yaml` — settings of the Material 3 palette generator (see below)
 - `dist/` — generated, committed output: `tokens.json` (source of truth) and `vuetify-theme.js` (Vuetify 3 theme)
 - `scripts/` — the build scripts: `m3-palette/` (generator), `merge-tokens.js`, `vuetify-theme/`
 
-The numeric prefixes also set the order of groups in `dist/tokens.json` and in Figma: a group appears where the earliest file first defines it.
+The numeric prefixes also set the order of groups in `dist/tokens.json` and in Figma: a group appears where the earliest file first defines it. Tokens that a later file adds to an existing group go to the end of that group.
 
 ## Usage
 
@@ -37,7 +38,7 @@ Don't edit the generated `src/1-schemes-m3.generated.json` and `src/5-colors-m3.
 
 ## M3 palette generator
 
-Generates the Material 3 tonal palettes (`Basic.colors-m3`, 18 tones each) and the Light/Dark M3 roles in `Theme.schemes` (primary, surface-container-*, and the extended `default`, `info`, `success`, `warning`). Only roles the generator can't express, `background` and `on-background`, are hand-written in `src/2-schemes-custom.json` and reference the palettes by alias.
+Generates the Material 3 tonal palettes (`Basic.colors-m3`, 18 tones each) and the Light/Dark M3 roles in `Theme.schemes` (primary, surface-container-*, and the extended `default`, `info`, `success`, `warning`). Only roles the generator can't express, `background` and `on-background`, are hand-written in `src/2-schemes-custom.json` and reference the palettes by alias. The frontend colours in `src/7-frontend-colors.json` are hand-written too.
 
 The pipeline, all configured in `m3-palette.config.yaml`:
 
