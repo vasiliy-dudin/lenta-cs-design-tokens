@@ -1,6 +1,13 @@
 {
 	"Theme": {
 		"schemes": {
+			"default": {
+				"$value": {
+					"Light": "alpha({schemes.on-surface}, {vuetify-variables.high-emphasis-opacity})",
+					"Dark": "alpha({schemes.on-surface}, {vuetify-variables.high-emphasis-opacity})"
+				},
+				"$description": "Text colour without color prop"
+			},
 			"background": {
 				"$type": "color",
 				"$value": {

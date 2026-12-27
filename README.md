@@ -6,7 +6,7 @@ Design tokens for the Lenta Omni Support Admin design system, shared between Fig
 
 - `src/` — token source files, merged in numeric-prefix order:
   - `1-schemes-m3.generated.json` — M3 roles of `Theme.schemes` (generated)
-  - `2-schemes-custom.json` — hand-written roles that the generator doesn't produce (`background`, `on-background`)
+  - `2-schemes-custom.json` — hand-written roles that the generator doesn't produce (`background`, `surface-variant`, `surface-light` and their `on-` pairs) and the `default` value, which overrides the generated one
   - `3-semantic.json` — the rest of `Theme`
   - `4-basic.json` — `Basic`: spacing, breakpoints, typography
   - `5-colors-m3.generated.json` — M3 tonal palettes `Basic.colors-m3` (generated)
@@ -38,7 +38,7 @@ Don't edit the generated `src/1-schemes-m3.generated.json` and `src/5-colors-m3.
 
 ## M3 palette generator
 
-Generates the Material 3 tonal palettes (`Basic.colors-m3`, 18 tones each) and the Light/Dark M3 roles in `Theme.schemes` (primary, surface-container-*, and the extended `default`, `info`, `success`, `warning`). Only roles the generator can't express, `background` and `on-background`, are hand-written in `src/2-schemes-custom.json` and reference the palettes by alias. The frontend colours in `src/7-frontend-colors.json` are hand-written too.
+Generates the Material 3 tonal palettes (`Basic.colors-m3`, 18 tones each) and the Light/Dark M3 roles in `Theme.schemes` (primary, surface-container-*, and the extended `default`, `info`, `success`, `warning`). Only roles the generator can't express are hand-written in `src/2-schemes-custom.json`: `background`, `surface-variant`, `surface-light` and their `on-` pairs. They reference the palettes by alias; the four `surface-*` ones are temporary tones. The value of `default` is overridden there too: it is `on-surface` × `high-emphasis-opacity`. The frontend colours in `src/7-frontend-colors.json` are hand-written too.
 
 The pipeline, all configured in `m3-palette.config.yaml`:
 
