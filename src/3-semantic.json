@@ -292,6 +292,17 @@
 					],
 					"$description": "State layer, transparent variants"
 				},
+				"disabled": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-surface}, {_vuetify-sass.button-disabled-overlay})",
+						"Dark": "alpha({schemes.on-surface}, {_vuetify-sass.button-disabled-overlay})"
+					},
+					"$scope": [
+						"ALL_FILLS"
+					],
+					"$description": "State layer of a disabled filled button without color"
+				},
 				"focus-ring": {
 					"$type": "color",
 					"$value": {
@@ -1372,6 +1383,14 @@
 					"Light": 0.62,
 					"Dark": 0.62
 				}
+			},
+			"field-overlay-opacity": {
+				"$type": "number",
+				"$value": {
+					"Light": 0.04,
+					"Dark": 0.04
+				},
+				"$description": "Opacity of .v-field__overlay of a filled field, VField.css"
 			}
 		},
 		"appBar": {
@@ -1658,6 +1677,17 @@
 			}
 		},
 		"input": {
+			"value": {
+				"$type": "color",
+				"$value": {
+					"Light": "alpha({schemes.default}, {vuetify-variables.high-emphasis-opacity})",
+					"Dark": "alpha({schemes.default}, {vuetify-variables.high-emphasis-opacity})"
+				},
+				"$scope": [
+					"ALL_FILLS"
+				],
+				"$description": "Text typed into a field: Vuetify applies high-emphasis-opacity to the text colour of the field"
+			},
 			"filled": {
 				"bg": {
 					"$type": "color",
@@ -1672,8 +1702,8 @@
 				"bg-hover": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({schemes.default}, 8%)",
-						"Dark": "alpha({schemes.default}, 8%)"
+						"Light": "alpha({schemes.default}, {_vuetify-sass.field-overlay-opacity} + {vuetify-variables.hover-opacity})",
+						"Dark": "alpha({schemes.default}, {_vuetify-sass.field-overlay-opacity} + {vuetify-variables.hover-opacity})"
 					},
 					"$scope": [
 						"ALL"
@@ -1696,8 +1726,8 @@
 				"bg-focus": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({schemes.default}, 16%)",
-						"Dark": "alpha({schemes.default}, 16%)"
+						"Light": "alpha({schemes.default}, {_vuetify-sass.field-overlay-opacity} + {vuetify-variables.focus-opacity})",
+						"Dark": "alpha({schemes.default}, {_vuetify-sass.field-overlay-opacity} + {vuetify-variables.focus-opacity})"
 					}
 				},
 				"border-disabled": {
