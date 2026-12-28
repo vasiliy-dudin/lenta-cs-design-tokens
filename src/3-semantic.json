@@ -1688,6 +1688,85 @@
 				],
 				"$description": "Text typed into a field: Vuetify applies high-emphasis-opacity to the text colour of the field"
 			},
+			"placeholder": {
+				"$type": "color",
+				"$value": {
+					"Light": "alpha({input.value}, {vuetify-variables.disabled-opacity})",
+					"Dark": "alpha({input.value}, {vuetify-variables.disabled-opacity})"
+				},
+				"$scope": [
+					"ALL_FILLS"
+				],
+				"$description": "Placeholder of a field: Vuetify applies disabled-opacity to the text typed into a field"
+			},
+			"icon": {
+				"$type": "color",
+				"$value": {
+					"Light": "alpha({schemes.default}, {vuetify-variables.medium-emphasis-opacity})",
+					"Dark": "alpha({schemes.default}, {vuetify-variables.medium-emphasis-opacity})"
+				},
+				"$scope": [
+					"ALL_FILLS"
+				],
+				"$description": "Icon inside a field: Vuetify applies medium-emphasis-opacity to the text colour of the field"
+			},
+			"label": {
+				"$type": "color",
+				"$value": {
+					"Light": "alpha({schemes.on-surface}, {vuetify-variables.medium-emphasis-opacity})",
+					"Dark": "alpha({schemes.on-surface}, {vuetify-variables.medium-emphasis-opacity})"
+				},
+				"$scope": [
+					"ALL_FILLS"
+				],
+				"$description": "Label of a field that is not in focus: Vuetify applies medium-emphasis-opacity to on-surface"
+			},
+			"details": {
+				"$type": "color",
+				"$value": {
+					"Light": "alpha({schemes.default}, {vuetify-variables.medium-emphasis-opacity})",
+					"Dark": "alpha({schemes.default}, {vuetify-variables.medium-emphasis-opacity})"
+				},
+				"$scope": [
+					"ALL_FILLS"
+				],
+				"$description": "Helper text under a field: Vuetify applies medium-emphasis-opacity to the text colour of the field"
+			},
+			"inverted": {
+				"value": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-surface-variant}, {vuetify-variables.high-emphasis-opacity})",
+						"Dark": "alpha({schemes.on-surface-variant}, {vuetify-variables.high-emphasis-opacity})"
+					},
+					"$scope": [
+						"ALL_FILLS"
+					],
+					"$description": "Text typed into a solo-inverted field in focus: Vuetify applies high-emphasis-opacity to on-surface-variant"
+				},
+				"icon": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({schemes.on-surface-variant}, {vuetify-variables.medium-emphasis-opacity})",
+						"Dark": "alpha({schemes.on-surface-variant}, {vuetify-variables.medium-emphasis-opacity})"
+					},
+					"$scope": [
+						"ALL_FILLS"
+					],
+					"$description": "Icon inside a solo-inverted field in focus: Vuetify applies medium-emphasis-opacity to on-surface-variant"
+				},
+				"placeholder": {
+					"$type": "color",
+					"$value": {
+						"Light": "alpha({input.inverted.value}, {vuetify-variables.disabled-opacity})",
+						"Dark": "alpha({input.inverted.value}, {vuetify-variables.disabled-opacity})"
+					},
+					"$scope": [
+						"ALL_FILLS"
+					],
+					"$description": "Placeholder of a solo-inverted field in focus: Vuetify applies disabled-opacity to the text typed into the field"
+				}
+			},
 			"filled": {
 				"bg": {
 					"$type": "color",
