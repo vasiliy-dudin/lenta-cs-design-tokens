@@ -98,7 +98,7 @@
 			}
 		},
 		"border": {
-			"divider": {
+			"default": {
 				"$type": "color",
 				"$value": {
 					"Light": "alpha({vuetify-variables.border-color}, {vuetify-variables.border-opacity})",
@@ -106,7 +106,28 @@
 				},
 				"$scope": [
 					"ALL"
-				]
+				],
+				"$description": "Vuetify border: --v-border-color × --v-border-opacity (class .border, VCard, VSheet, VList, VTable, VBtnGroup)"
+			},
+			"_divider-opacity": {
+				"$type": "number",
+				"$value": {
+					"Light": "{vuetify-variables.high-emphasis-opacity} * {vuetify-variables.border-opacity}",
+					"Dark": "{vuetify-variables.high-emphasis-opacity} * {vuetify-variables.border-opacity}"
+				},
+				"$description": "Separate token because alpha() reads each reference as a percent before multiplying: 87 % × 12 % would give 1044 %"
+			},
+			"divider": {
+				"$type": "color",
+				"$value": {
+					"Light": "alpha({schemes.on-surface}, {border._divider-opacity})",
+					"Dark": "alpha({schemes.on-surface}, {border._divider-opacity})"
+				},
+				"$scope": [
+					"ALL_FILLS",
+					"STROKE_COLOR"
+				],
+				"$description": "VDivider on a card: text colour of the parent (on-surface × high-emphasis) × border-opacity"
 			}
 		},
 		"elevation": {
@@ -1462,6 +1483,16 @@
 					"Light": "{colors-m2.grey.400}",
 					"Dark": "{colors-m2.grey.600}"
 				},
+				"$scope": [
+					"ALL"
+				]
+			}
+		},
+		"badge": {
+			"text-default": {
+				"$type": "color",
+				"$value": "alpha({schemes.on-surface-variant}, {vuetify-variables.high-emphasis-opacity})",
+				"$description": "Text and icon of VBadge without color prop",
 				"$scope": [
 					"ALL"
 				]
