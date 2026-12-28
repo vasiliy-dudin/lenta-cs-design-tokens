@@ -1662,8 +1662,8 @@
 				"bg": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({text.primary}, 4%)",
-						"Dark": "alpha({text.primary}, 4%)"
+						"Light": "alpha({schemes.default}, 4%)",
+						"Dark": "alpha({schemes.default}, 4%)"
 					},
 					"$scope": [
 						"ALL"
@@ -1672,8 +1672,8 @@
 				"bg-hover": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({text.primary}, 8%)",
-						"Dark": "alpha({text.primary}, 8%)"
+						"Light": "alpha({schemes.default}, 8%)",
+						"Dark": "alpha({schemes.default}, 8%)"
 					},
 					"$scope": [
 						"ALL"
@@ -1682,36 +1682,36 @@
 				"border": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({text.primary}, 38%)",
-						"Dark": "alpha({text.primary}, 38%)"
+						"Light": "alpha({schemes.default}, 38%)",
+						"Dark": "alpha({schemes.default}, 38%)"
 					}
 				},
 				"border-hover": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({text.primary}, 87%)",
-						"Dark": "alpha({text.primary}, 87%)"
+						"Light": "alpha({schemes.default}, {vuetify-variables.high-emphasis-opacity})",
+						"Dark": "alpha({schemes.default}, {vuetify-variables.high-emphasis-opacity})"
 					}
 				},
 				"bg-focus": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({text.primary}, 16%)",
-						"Dark": "alpha({text.primary}, 16%)"
+						"Light": "alpha({schemes.default}, 16%)",
+						"Dark": "alpha({schemes.default}, 16%)"
 					}
 				},
 				"border-disabled": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({schemes.on-surface}, 38%)",
-						"Dark": "alpha({schemes.on-surface}, 38%)"
+						"Light": "alpha({schemes.on-surface}, {vuetify-variables.disabled-opacity} * 0.38)",
+						"Dark": "alpha({schemes.on-surface}, {vuetify-variables.disabled-opacity} * 0.38)"
 					}
 				},
 				"border-focus": {
 					"$type": "color",
 					"$value": {
-						"Light": "{text.primary}",
-						"Dark": "{text.primary}"
+						"Light": "{schemes.default}",
+						"Dark": "{schemes.default}"
 					}
 				}
 			},
@@ -1719,8 +1719,8 @@
 				"border": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({text.primary}, 38%)",
-						"Dark": "alpha({text.primary}, 38%)"
+						"Light": "alpha({schemes.default}, 38%)",
+						"Dark": "alpha({schemes.default}, 38%)"
 					},
 					"$scope": [
 						"ALL"
@@ -1729,8 +1729,8 @@
 				"border-hover": {
 					"$type": "color",
 					"$value": {
-						"Light": "alpha({text.primary}, 87%)",
-						"Dark": "alpha({text.primary}, 87%)"
+						"Light": "alpha({schemes.default}, {vuetify-variables.high-emphasis-opacity})",
+						"Dark": "alpha({schemes.default}, {vuetify-variables.high-emphasis-opacity})"
 					},
 					"$scope": [
 						"ALL"
@@ -1739,8 +1739,8 @@
 				"border-focus": {
 					"$type": "color",
 					"$value": {
-						"Light": "{text.primary}",
-						"Dark": "{text.primary}"
+						"Light": "{schemes.default}",
+						"Dark": "{schemes.default}"
 					}
 				}
 			},
